@@ -1,0 +1,118 @@
+# Baby ANDI — Nasogastric Tube (NGT) Training Device for Caregivers
+
+A high-fidelity infant training mannequin designed to help caregivers practise nasogastric tube (NGT) insertion with realistic anatomy, tactile feel, and real-time feedback.
+
+> **Note:** This repository documents a prototype/training device. It is **not** a certified medical device and is not intended for clinical use.
+
+---
+
+## Problem
+Caregivers learning infant NGT insertion often have limited access to realistic training tools. Low-fidelity mannequins lack anatomical realism and do not simulate patient distress, which can reduce caregiver confidence and preparedness.
+
+---
+
+## Solution Overview
+Baby ANDI is a training mannequin that:
+- Models infant anatomy relevant to NGT insertion (focused on realism and tactile sensation)
+- Detects insertion progress/incorrect placement using embedded sensors
+- Provides real-time feedback via visual and audio cues (e.g., “distress” vs “success”)
+
+The final concept includes:
+1. **Demonstration model** (visual aid with common mistakes and best practices)
+2. **Training mannequin** (hands-on insertion with feedback)
+
+---
+
+## Key Features
+- Real-time feedback during insertion (visual + audio)
+- Sensor-based detection at key anatomical checkpoints
+- Modular design approach for training and troubleshooting scenarios
+- Portable prototype intended for repeated practice
+
+---
+
+## System Architecture (High-level)
+**Inputs**
+- Force/pressure sensors placed along the insertion pathway
+
+**Controller**
+- Microcontroller (e.g., Arduino Nano)
+
+**Outputs**
+- LEDs (e.g., “incorrect path” vs “successful placement” indicators)
+- Speaker/audio cues (e.g., crying/distress vs normal)
+
+---
+
+## Hardware (Prototype)
+> Update this section to match your actual build.
+
+- Microcontroller: Arduino Nano
+- Sensors: Force sensitive resistors (FSRs)
+- Outputs: LEDs + speaker
+- Power: 9V battery
+- Body/tract: 3D printed anatomical components (material selected for tactile feel)
+
+---
+
+## Materials & Mechanical Design
+> Replace with your final CAD/material notes.
+
+- CAD: SolidWorks / segmentation-based modelling workflow
+- Material selection focused on balancing tactile feel and durability
+- Two-part solution: demo model + enclosed mannequin assembly
+
+---
+
+## Build Notes
+### Electronics
+1. Mount sensors at defined checkpoints (e.g., nostrils, nasopharynx, end-of-oesophagus).
+2. Wire sensors to the microcontroller analog inputs.
+3. Wire LEDs and speaker to appropriate output pins.
+4. Validate thresholds and debounce logic for reliable triggering.
+
+### Mechanical
+1. Print anatomical components.
+2. Embed sensors without compressing/covering sensing areas.
+3. Assemble into the mannequin housing.
+4. Secure wiring and electronics for safe handling.
+
+---
+
+## Usage
+1. Power on the mannequin.
+2. Insert the NGT as instructed (training scenario).
+3. Observe real-time feedback:
+   - Visual indicators (LEDs)
+   - Audio cues (speaker)
+4. Reset and repeat for practice and troubleshooting.
+
+---
+
+## Results / Validation
+> Add your evaluation method and outcomes.
+- Stakeholder feedback summary:
+- What improved vs baseline mannequins:
+- Limitations observed:
+
+---
+
+## Future Work
+> Add your planned improvements, e.g.:
+- Simulated infant movement/restlessness
+- Expanded complication simulation (e.g., coiling)
+- Additional feedback modes (e.g., aspiration-focused checks)
+- Improved manufacturability and durability
+
+---
+
+## Repository Structure (Recommended)
+```text
+.
+├─ README.md
+├─ docs/                  # report, posters, references, user guide
+├─ cad/                   # CAD files, STLs, drawings
+├─ firmware/              # Arduino code
+├─ electronics/           # schematics, wiring diagrams, BOM
+├─ media/                 # photos, demo videos, diagrams
+└─ experiments/           # sensor calibration notes, test logs
